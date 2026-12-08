@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Syncbox Archive Android 앱과 Chrome 확장의 저장, 오프라인 열람, Google Drive 연결 해제와 데이터 삭제를 안내합니다.">
+  <title>Syncbox Archive 지원 / Support | Studio Monmal</title>
+  <link rel="canonical" href="https://archnetwa.github.io/studiomonmal/apps/syncbox-archive/support/">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <p class="sub">Studio Monmal · Syncbox Archive</p>
+  <h1>지원</h1>
+  <p lang="en">Support</p>
+  <p class="sub">기준 버전 / Covered versions: Android 0.1.0 · Chrome extension 0.1.0<br>시행일 및 업데이트 / Effective and updated <time datetime="2026-12-09">2026-12-09</time></p>
+</header>
+<nav aria-label="앱 문서 / App documents">
+  <a href="../">Syncbox Archive</a>
+  <a href="../privacy/">개인정보처리방침 / Privacy Policy</a>
+  <a href="../terms/">이용약관 / Terms of Service</a>
+  <a href="./" aria-current="page">지원 / Support</a>
+</nav>
+<div class="lang"><a href="#ko">한국어</a><a href="#en" lang="en">English</a></div>
+<main>
+<section id="ko" lang="ko">
+<h2>Android 앱: 저장과 오프라인 열람</h2>
+  <p>브라우저에서 웹 글의 주소를 Syncbox Archive로 공유하세요. 앱이 자체 WebView로 페이지를 열어 저장합니다. 로그인이 필요한 글은 앱 설정의 사이트 로그인 화면에서 해당 사이트에 로그인한 뒤 저장하세요. 접근성 서비스나 화면 녹화 권한은 필요하지 않습니다. 저장 완료 후 보관함에서 글을 열어 필요한 본문과 이미지가 보이는지 확인하세요. 기기에 저장된 글은 오프라인에서도 읽을 수 있습니다.</p>
+  <h2>Chrome 확장: 폴더 선택과 저장</h2>
+  <p>확장 보관함에서 PC의 저장 폴더를 선택하고 읽기·쓰기 접근을 허용하세요. 저장할 글이 열린 탭에서 확장 팝업의 저장 명령, 페이지 우클릭 메뉴 또는 <code>Ctrl+Shift+S</code>(macOS: <code>Command+Shift+S</code>)를 사용합니다. 로그인 글은 해당 Chrome 탭에서 먼저 로그인하세요. 일반 웹 페이지에서 사용하고, 폴더 접근 오류가 나면 보관함에서 폴더를 다시 선택하거나 접근을 다시 허용하세요.</p>
+  <p>Chrome 확장의 Google 연결은 Chrome Identity를 사용합니다. Android 앱의 사이트 로그인 세션과 PC 브라우저의 사이트 로그인 세션은 별개입니다.</p>
+  <h2>Google Drive 연결과 동기화</h2>
+  <p>동기화를 원할 때 Android 앱 설정 또는 Chrome 확장 보관함 설정에서 Google Drive 연결을 선택하고 Google 화면에서 승인하세요. 요청 범위는 <code>drive.file</code>이며 앱이 만든 파일에 사용합니다. 폰과 PC에서 같은 Google 계정을 연결하면 Drive의 <code>Syncbox Archive</code> 보관함을 사용합니다. 로컬 저장·열람에는 Google 연결이 필요하지 않습니다.</p>
+  <p>폰은 Wi-Fi(비종량제 네트워크)에서만 동기화하며 이 제한은 끌 수 없습니다. 모바일 데이터이거나 Wi-Fi가 종량제로 지정되어 있으면 동기화를 기다립니다. 연결 계정, 네트워크와 마지막 동기화·경고 상태를 확인하고 지금 동기화를 요청하세요. PC 확장에서는 선택 폴더 접근 권한과 인터넷 연결도 확인하세요. 다시 연결이 필요하다는 안내가 나오면 Google 승인을 다시 진행하세요.</p>
+  <h2>일부 내용이 저장되지 않을 때</h2>
+  <p>페이지와 이미지가 충분히 열린 상태에서 다시 저장하세요. 사이트 로그인·접근 제한·시간 제한 때문에 일부 리소스가 빠질 수 있습니다. 저장 경고가 있다면 오프라인 열람 전에 내용을 확인하세요. 광고 제거와 원본 모양 보존은 사이트 구성에 따라 차이가 날 수 있습니다.</p>
+  <h2>휴지통과 영구 삭제</h2>
+  <p>앱이나 확장의 삭제는 글을 휴지통으로 보냅니다. 휴지통에서 복원하거나 영구 삭제·휴지통 비우기를 선택할 수 있습니다. 휴지통 이동 후 30일이 지나면 자동 영구 삭제 대상이며 복원할 수 없습니다. 파일 정리는 앱·확장이 다음으로 실행·정리·동기화할 때 반영합니다.</p>
+  <p>영구 삭제 후에도 다른 기기에 삭제를 전달하려고 주소·제목 등을 포함한 <code>meta.json</code>을 남깁니다. 영구 삭제 시점에서 추가로 30일 뒤 정리할 때 항목 폴더 전체를 삭제합니다. 오랫동안 꺼져 있던 기기는 다시 실행하고 동기화해야 자기 사본을 정리합니다.</p>
+  <h2>Google 연결 해제와 권한 철회</h2>
+  <p><strong>Chrome 확장:</strong> 보관함 설정에서 Drive 연결 해제를 선택하세요. Google 연결 폐기를 확인하라는 오류가 나오면 <a href="https://myaccount.google.com/connections">Google 계정의 서드 파티 연결</a>에서 Syncbox Archive의 접근 권한을 제거하세요.</p>
+  <p><strong>Android 앱:</strong> 기준 버전 0.1.0에는 앱 안의 연결 해제 버튼이 없습니다. <a href="https://myaccount.google.com/connections">Google 계정의 서드 파티 연결</a>에서 Syncbox Archive 권한을 제거하세요. 이 페이지는 확장의 권한을 별도로 확인·철회할 때도 사용할 수 있습니다. <a href="https://support.google.com/accounts/answer/13533235">Google 연결 관리 도움말</a>도 참고하세요. 연결 해제·권한 철회만으로 저장 파일이 지워지지는 않습니다.</p>
+  <h2>모든 데이터를 지우려면</h2>
+  <ul>
+    <li>Android 앱을 제거하거나 Android 설정에서 앱 저장 데이터를 지우면 폰의 앱 전용 저장본·설정·사이트 로그인 데이터가 삭제됩니다.</li>
+    <li>Chrome 확장을 제거하면 브라우저 프로필의 확장 데이터가 삭제됩니다. PC에서 선택한 실제 저장 폴더는 남으므로 파일 관리자에서 별도로 삭제하세요.</li>
+    <li>Drive 사본도 없애려면 모든 기기의 Google 접근을 먼저 중단하고 Drive의 <code>Syncbox Archive</code> 폴더를 삭제한 뒤 Drive 휴지통을 비우세요. 연결된 기기에 로컬 사본이 남으면 다시 올라갈 수 있습니다.</li>
+    <li>다른 기기의 로컬 사본과 따로 복사·내보낸 파일은 해당 위치에서 직접 삭제하세요.</li>
+  </ul>
+  <p>자세한 저장·보존 범위는 <a href="../privacy/">개인정보처리방침</a>을 참고하세요.</p>
+  <h2>문의</h2>
+  <p><a href="mailto:studiomonmal@gmail.com">studiomonmal@gmail.com</a>로 Syncbox Archive의 Android 앱 또는 Chrome 확장 중 어느 쪽인지, 앱·확장과 Android·Chrome 버전, 문제가 생긴 기능, 재현 순서와 개인정보를 지운 오류 문구를 보내주세요. 비공개 저장본, 비밀번호, 토큰·쿠키·인증 코드는 보내지 마세요.</p>
+</section>
+<hr>
+<section id="en" lang="en">
+<h2>Android app: saving and offline reading</h2>
+  <p>Share an article URL from your browser to Syncbox Archive. The app opens and saves it using its own WebView. For sign-in-only articles, sign into the site through the app settings' site-login screen first. No accessibility service or screen-recording permission is needed. After saving completes, open the article in the library and check the body and images you need. Articles saved on the device can be read offline.</p>
+  <h2>Chrome extension: folder selection and saving</h2>
+  <p>Choose a PC storage folder in the extension library and grant read/write access. With the article tab open, use the extension popup's save command, page context menu or <code>Ctrl+Shift+S</code> (<code>Command+Shift+S</code> on macOS). Sign into restricted articles in that Chrome tab first. Use ordinary web pages; if folder access fails, reselect the folder or grant access again in the library.</p>
+  <p>The Chrome extension's Google connection uses Chrome Identity. Android's site-login session and your PC browser's site-login session are separate.</p>
+  <h2>Google Drive connection and synchronization</h2>
+  <p>When you want synchronization, choose Google Drive connection in Android app settings or the Chrome extension's library settings and approve on Google's screen. The requested scope is <code>drive.file</code>, used for files the app creates. Connect the same Google account on your phone and PC to use the <code>Syncbox Archive</code> Drive library. Local saving and reading need no Google connection.</p>
+  <p>Phone synchronization runs only on Wi-Fi (an unmetered network); this restriction cannot be disabled. Synchronization waits on mobile data or Wi-Fi marked as metered. Check the connected account, network, last synchronization and warnings, then request synchronization now. On PC, also check the selected folder's permission and internet connection. If prompted to reconnect, authorize Google again.</p>
+  <h2>When content is missing</h2>
+  <p>Let the page and images finish loading and save again. Site sign-in, access restrictions or time limits can leave resources out. If a save has warnings, check the content before relying on offline reading. Ad removal and appearance preservation can vary by site.</p>
+  <h2>Trash and permanent deletion</h2>
+  <p>Deleting in the app or extension moves articles to Trash. Restore them there, or choose permanent deletion or empty Trash. After 30 days in Trash, articles become automatically permanently deleted and cannot be restored. File cleanup is applied when the app or extension next runs, cleans up or synchronizes.</p>
+  <p>After permanent deletion, <code>meta.json</code>, including the URL and title, remains to communicate deletion to other devices. Cleanup removes the entire item folder after another 30 days from permanent deletion. A device that has been off must run and synchronize again to clean up its copy.</p>
+  <h2>Disconnecting Google and revoking access</h2>
+  <p><strong>Chrome extension:</strong> disconnect Drive in library settings. If an error asks you to check Google revocation, remove Syncbox Archive access in <a href="https://myaccount.google.com/connections">Google third-party connections</a>.</p>
+  <p><strong>Android app:</strong> covered version 0.1.0 has no in-app disconnect button. Remove Syncbox Archive access in <a href="https://myaccount.google.com/connections">Google third-party connections</a>. You can also use that page to review or revoke the extension's access separately. See <a href="https://support.google.com/accounts/answer/13533235">Google's connection-management help</a>. Disconnection or revocation alone does not delete saved files.</p>
+  <h2>Deleting all data</h2>
+  <ul>
+    <li>Uninstall the Android app or clear its storage in Android settings to delete the phone's app-private archives, preferences and site-login data.</li>
+    <li>Removing the Chrome extension deletes its browser-profile data. Your selected PC folder remains; delete it separately using your file manager.</li>
+    <li>To remove Drive copies, stop Google access on all devices first, delete the <code>Syncbox Archive</code> folder in Drive and empty Drive Trash. Connected devices with remaining local copies can upload them again.</li>
+    <li>Delete local copies on other devices and any separately copied or exported files at their own locations.</li>
+  </ul>
+  <p>See the <a href="../privacy/">Privacy Policy</a> for storage and retention details.</p>
+  <h2>Contact</h2>
+  <p>Email <a href="mailto:studiomonmal@gmail.com">studiomonmal@gmail.com</a> with whether the issue affects the Android app or Chrome extension, app/extension and Android/Chrome versions, the feature, reproduction steps and a redacted error message. Do not send private archives, passwords, tokens, cookies or verification codes.</p>
+</section>
+</main>
+<footer><a href="mailto:studiomonmal@gmail.com">studiomonmal@gmail.com</a> · <a href="../../../">Studio Monmal</a></footer>
+</body>
+</html>

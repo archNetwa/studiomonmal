@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="Syncbox Archive Android 앱과 Chrome 확장의 데이터 저장 위치, Google Drive 권한, Chrome 권한과 삭제 방법을 설명합니다.">
+  <title>Syncbox Archive 개인정보처리방침 / Privacy Policy | Studio Monmal</title>
+  <link rel="canonical" href="https://archnetwa.github.io/studiomonmal/apps/syncbox-archive/privacy/">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <p class="sub">Studio Monmal · Syncbox Archive</p>
+  <h1>개인정보처리방침</h1>
+  <p lang="en">Privacy Policy</p>
+  <p class="sub">기준 버전 / Covered versions: Android 0.1.0 · Chrome extension 0.1.0<br>시행일 및 업데이트 / Effective and updated <time datetime="2026-12-09">2026-12-09</time></p>
+</header>
+<nav aria-label="앱 문서 / App documents">
+  <a href="../">Syncbox Archive</a>
+  <a href="./" aria-current="page">개인정보처리방침 / Privacy Policy</a>
+  <a href="../terms/">이용약관 / Terms of Service</a>
+  <a href="../support/">지원 / Support</a>
+</nav>
+<div class="lang"><a href="#ko">한국어</a><a href="#en" lang="en">English</a></div>
+<main>
+<section id="ko" lang="ko">
+<h2>1. 적용 범위와 운영 주체</h2>
+  <p>이 방침은 Studio Monmal이 관리하는 Syncbox Archive의 Android 앱(<code>dev.thor009</code>)과 Chrome 확장에 적용됩니다. 개발자는 사용자 데이터를 수신·보관하는 서버를 운영하지 않으며, 사용자의 저장본·로그인 정보·Google 인증 토큰을 받거나 보관하지 않습니다.</p>
+  <h2>2. 처리하는 데이터와 목적</h2>
+  <ul>
+    <li><strong>저장한 웹 글.</strong> 선택한 페이지의 주소, 제목, 본문, 이미지·스타일·글꼴 등의 리소스를 오프라인 열람에 사용합니다. 저장본에는 로그인 후에만 볼 수 있는 내용이나 개인정보가 포함될 수 있습니다.</li>
+    <li><strong>보관함 정보.</strong> 항목 식별자, 사이트, 저장 시각·클라이언트 버전, 저장 당시 화면 폭·경고 등의 기록, 파일 크기·해시, 본문 텍스트·미리보기, 폴더, 태그·메모·즐겨찾기·읽음 상태·수정 제목과 삭제 시각 등을 저장·검색·분류·동기화에 사용합니다. 본문은 <code>page.html</code>, 메타데이터는 <code>meta.json</code>, 폴더 정보는 <code>folders.json</code>에 저장하며 본문 텍스트·미리보기 등은 생성된 경우 함께 보관합니다.</li>
+    <li><strong>설정과 동기화.</strong> 화면·저장 설정, Google 연결 상태, 연결 계정의 이메일 주소, 마지막 동기화 시각과 파일 비교 상태 등을 기능 제공에 사용합니다. Google 인증 토큰은 승인된 Drive 요청에 사용하며 자체 데이터 파일에 저장하지 않습니다. 인증 제공자인 Google·Chrome이 인증과 토큰 관리를 처리합니다.</li>
+  </ul>
+  <h2>3. Android 앱</h2>
+  <p>앱은 공유받은 웹 주소를 자체 WebView로 직접 열어 저장합니다. 사이트 로그인은 앱 안의 사이트 화면에서 사용자가 직접 하며, WebView의 쿠키·사이트 저장소로 로그인 상태가 기기에 남을 수 있습니다. 접근성 서비스, 다른 앱 화면 조작, 화면 녹화를 사용하지 않습니다.</p>
+  <p>저장본은 폰의 앱 전용 <code>library/</code> 폴더에, 검색용 색인·설정·동기화 비교 기록은 앱 전용 데이터에 보관합니다. 저장 상태 알림을 위해 Android 알림 권한을 요청합니다. Google Drive 업로드·다운로드는 Wi-Fi(비종량제 네트워크)에서만 허용하며 이 제한은 끌 수 없습니다. 이 제한은 웹 글 자체를 열거나 저장할 때의 통신을 막는 설정이 아닙니다.</p>
+  <h2>4. Chrome 확장</h2>
+  <p>확장은 사용자가 저장을 요청한 탭에 스크립트를 실행해 페이지 내용을 읽고 리소스를 내려받습니다. 현재 보이는 탭의 정지 이미지를 목록 미리보기로 만들 수 있으며 화면 녹화는 하지 않습니다. 저장본은 PC에서 사용자가 선택하고 읽기·쓰기를 허용한 폴더에 보관합니다.</p>
+  <p>브라우저 프로필의 IndexedDB에는 선택 폴더의 접근 핸들, 메타데이터·검색 텍스트·미리보기의 파생 색인과 동기화 비교 기록을 보관합니다. <code>chrome.storage.local</code>에는 설정과 Google 연결 상태를, <code>chrome.storage.session</code>에는 계정 이메일 주소와 저장·동기화 진행 상태 등을 보관합니다. 폴더의 파일이 정본이며 색인은 다시 만들 수 있습니다.</p>
+  <h2>5. Google 로그인·Drive와 외부 통신</h2>
+  <p>Google 로그인·승인은 Drive 동기화를 연결할 때만 필요하며, 로컬 저장·열람에는 필요하지 않습니다. 승인 후에는 재승인 없이 기존 연결로 동기화할 수 있습니다. 요청 범위는 <code>https://www.googleapis.com/auth/drive.file</code> 하나입니다. Syncbox Archive는 사용자의 Drive에 만든 <code>Syncbox Archive</code> 폴더와 보관함 파일을 생성·조회·수정·삭제하는 데 이 권한을 사용하며, Drive 전체에 대한 접근 권한을 요청하지 않습니다. <a href="https://developers.google.com/workspace/drive/api/guides/api-specific-auth">Google의 Drive 권한 설명</a>을 참고하세요.</p>
+  <p>Drive 연결 시 계정 이메일 주소를 확인하며 저장본과 보관함 메타데이터를 사용자 Google Drive와 기기 사이에 직접 전송합니다. 저장 시에는 원본 웹사이트와 리소스 제공 서버에 접속하므로 해당 서버가 주소·IP 주소·사이트 로그인 세션 등 통신 정보를 처리할 수 있습니다. Android 앱은 광고 차단 목록(EasyList와 한국어 목록)을 내려받습니다. Chrome 확장의 리소스 요청은 사이트 쿠키가 적용될 수 있고 원본 페이지 주소를 Referer로 보낼 수 있습니다. Google과 원본 사이트의 처리는 각 서비스의 방침을 따릅니다.</p>
+  <p>개발자는 보관함 데이터를 광고·추적·판매·AI 학습에 사용하거나 그러한 목적으로 제공하지 않습니다. Google API에서 받은 정보의 사용과 다른 앱으로의 이전은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>의 제한적 사용(Limited Use) 요건을 준수합니다. Google 데이터는 이 문서에 설명한 보관함 동기화와 연결 상태 표시에 사용합니다.</p>
+  <h2>6. Chrome 권한과 용도</h2>
+  <ul>
+    <li><code>identity</code>: 동기화를 선택했을 때 Google 승인과 Drive 액세스 토큰을 요청하고 연결 해제를 처리합니다.</li>
+    <li><code>activeTab</code>: 저장을 요청한 현재 탭에 접근하고 보이는 탭의 미리보기를 만듭니다.</li>
+    <li><code>scripting</code>: 선택한 탭에서 페이지 구조·본문·리소스 정보를 추출합니다.</li>
+    <li><code>storage</code>: 설정·Google 연결 상태와 저장·동기화 상태를 보관합니다.</li>
+    <li><code>unlimitedStorage</code>: 보관함의 검색 텍스트·미리보기 등을 포함한 브라우저 저장 색인을 유지하는 데 사용합니다.</li>
+    <li><code>contextMenus</code>: 페이지의 우클릭 메뉴에 저장 명령을 제공합니다.</li>
+    <li><code>declarativeNetRequestWithHostAccess</code>: 확장이 저장 중 내려받는 리소스 요청에 원본 페이지 주소의 Referer를 설정해 이미지·글꼴 등의 참조 검사를 지원합니다.</li>
+    <li>호스트 접근 <code>&lt;all_urls&gt;</code>: 여러 사이트의 글과 외부 이미지·CSS·글꼴 등을 저장하고 Google API에 접속하기 위해 사용합니다. 모든 방문 기록을 수집하는 용도가 아닙니다.</li>
+  </ul>
+  <h2>7. 보존 기간·휴지통·삭제</h2>
+  <p>보통의 저장본과 설정은 사용자가 삭제할 때까지 보관합니다. 앱이나 확장에서 글을 삭제하면 휴지통으로 이동하고 복원할 수 있습니다. 휴지통으로 보낸 뒤 30일이 지나거나 사용자가 영구 삭제·휴지통 비우기를 선택하면 복원할 수 없습니다. 본문·미리보기 등의 파일은 각 기기가 정리 작업을 수행하고, Drive는 동기화가 진행될 때 삭제됩니다. 꺼져 있거나 오프라인인 기기는 다음 실행·동기화 때 반영하므로 30일째에 모든 사본이 즉시 없어지는 것은 아닙니다.</p>
+  <p>영구 삭제 뒤에도 <code>meta.json</code>은 다른 기기에 삭제를 전달하는 기록으로 남습니다. 이 기록에는 원래 주소·제목과 항목 메타데이터가 포함됩니다. 영구 삭제 시각(자동 삭제는 휴지통 이동 후 30일 시점)에서 추가로 30일이 지난 뒤 정리 작업에서 항목 폴더 전체를 삭제합니다.</p>
+  <ul>
+    <li><strong>Google 접근 중단.</strong> Chrome 확장의 보관함 설정에서 Drive 연결 해제를 선택합니다. Google 권한 철회가 실패했다는 안내가 나오면 <a href="https://myaccount.google.com/connections">Google 계정의 서드 파티 연결</a>에서 권한을 제거하세요. Android 0.1.0에는 앱 안의 연결 해제 버튼이 없으므로 같은 Google 계정 페이지에서 권한을 제거합니다. 권한 철회 자체는 로컬·Drive 파일을 삭제하지 않습니다.</li>
+    <li><strong>Android 로컬 데이터.</strong> 앱을 제거하거나 Android 설정에서 앱의 저장 데이터를 지우면 앱 전용 저장본·색인·설정·WebView 사이트 데이터가 삭제됩니다. Drive와 다른 기기의 사본은 남습니다.</li>
+    <li><strong>Chrome 로컬 데이터.</strong> 확장을 제거하면 브라우저 프로필의 확장 저장 데이터는 삭제되지만, PC에서 선택한 실제 폴더의 저장본은 남습니다. 해당 폴더는 파일 관리자에서 별도로 삭제하세요. 브라우저 사이트의 로그인 데이터는 확장 제거로 지워지지 않습니다.</li>
+    <li><strong>Drive 전체 보관함.</strong> 다시 업로드되지 않도록 모든 기기의 Google 접근을 먼저 중단한 뒤 Drive의 <code>Syncbox Archive</code> 폴더를 삭제하고 Drive 휴지통에서도 영구 삭제하세요. 각 기기의 로컬 사본도 따로 지워야 합니다.</li>
+  </ul>
+  <h2>8. 문의와 문서 사이트</h2>
+  <p>문의는 <a href="mailto:studiomonmal@gmail.com">studiomonmal@gmail.com</a>로 보내주세요. 직접 보낸 문의와 회신 주소는 답변을 위해 처리합니다. 저장한 비공개 글, 비밀번호, 인증 토큰·쿠키·코드는 보내지 마세요.</p>
+  <p>이 문서 사이트에는 분석 스크립트·입력 양식·쿠키 설정 코드가 없습니다. GitHub Pages는 페이지 제공을 위해 IP 주소 등의 접속 정보를 처리할 수 있습니다. <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 개인정보처리방침</a>을 참고하세요. 처리 방식이 바뀌면 관련 문서와 시행일을 갱신합니다.</p>
+</section>
+<hr>
+<section id="en" lang="en">
+<h2>1. Scope and operator</h2>
+  <p>This policy covers the Syncbox Archive Android app (<code>dev.thor009</code>) and Chrome extension managed by Studio Monmal. The developer operates no server that receives or stores user data and does not receive or retain your archives, sign-in information or Google authentication tokens.</p>
+  <h2>2. Data and purposes</h2>
+  <ul>
+    <li><strong>Saved articles.</strong> The selected page's URL, title, body and resources such as images, styles and fonts are used for offline reading. Archives may contain personal information or content available only after signing in.</li>
+    <li><strong>Library information.</strong> Item identifiers, site, save time and client version, capture records such as viewport width and warnings, file sizes and hashes, text and thumbnails, folders, tags, notes, favorites, read status, edited titles and deletion times support saving, search, organization and synchronization. The body is stored in <code>page.html</code>, metadata in <code>meta.json</code> and folders in <code>folders.json</code>; text and thumbnails are kept when generated.</li>
+    <li><strong>Settings and synchronization.</strong> Display and saving preferences, Google connection status, the connected account's email address, last synchronization time and file comparison state support these features. Google authentication tokens are used for authorized Drive requests and are not written to our own data files. Google and Chrome manage authentication and tokens as authentication providers.</li>
+  </ul>
+  <h2>3. Android app</h2>
+  <p>The app opens shared web URLs directly in its own WebView to save them. You sign into sites yourself in the app's site screen; WebView cookies and site storage can retain the session on the device. It uses no accessibility service, control of other apps' screens or screen recording.</p>
+  <p>Archives stay in the phone's app-private <code>library/</code> folder; search indexes, preferences and synchronization comparison records stay in app-private data. Android notification permission is requested for saving-status notifications. Drive uploads and downloads run only on Wi-Fi (an unmetered network), with no setting to disable this restriction. This is not a restriction on network traffic used to open or save the web article itself.</p>
+  <h2>4. Chrome extension</h2>
+  <p>The extension runs a script in the tab you request to save, reads its content and downloads resources. It may create a still image of the visible tab as a library thumbnail; it does not record screen video. Archives stay in the PC folder you select and grant read/write access to.</p>
+  <p>IndexedDB in the browser profile stores the selected folder handle, derived indexes of metadata, search text and thumbnails, and synchronization comparison records. <code>chrome.storage.local</code> holds preferences and Google connection state; <code>chrome.storage.session</code> holds the account email and saving/synchronization status. The folder's files are authoritative; indexes can be rebuilt.</p>
+  <h2>5. Google sign-in, Drive and external connections</h2>
+  <p>Google sign-in and authorization are needed only when connecting Drive synchronization, not for local saving or reading. Once authorized, the existing connection can synchronize without repeated approval. The sole requested scope is <code>https://www.googleapis.com/auth/drive.file</code>. Syncbox Archive uses it to create, read, update and delete the <code>Syncbox Archive</code> folder and archive files it creates in your Drive; it does not request access to your entire Drive. See <a href="https://developers.google.com/workspace/drive/api/guides/api-specific-auth">Google's Drive scope documentation</a>.</p>
+  <p>The Drive connection retrieves the account email and transfers archives and library metadata directly between your devices and your Google Drive. Saving connects to the original website and resource hosts, which may process request information such as URLs, IP addresses and site sessions. Android downloads ad-blocking lists (EasyList and a Korean list). The Chrome extension's resource requests may use site cookies and send the original page URL as the Referer. Google and original websites handle data under their own policies.</p>
+  <p>The developer does not use or provide library data for advertising, tracking, sale or AI training. Use of information received from Google APIs and transfer to other apps comply with the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements. Google data is used for the library synchronization and connection status described here.</p>
+  <h2>6. Chrome permissions and purposes</h2>
+  <ul>
+    <li><code>identity</code>: requests Google authorization and Drive access tokens when you choose synchronization, and handles disconnection.</li>
+    <li><code>activeTab</code>: accesses the current tab you request to save and creates its visible-tab thumbnail.</li>
+    <li><code>scripting</code>: extracts page structure, text and resource information from the selected tab.</li>
+    <li><code>storage</code>: stores preferences, Google connection state and saving/synchronization status.</li>
+    <li><code>unlimitedStorage</code>: supports browser library indexes containing search text and thumbnails.</li>
+    <li><code>contextMenus</code>: adds a page-saving command to the context menu.</li>
+    <li><code>declarativeNetRequestWithHostAccess</code>: sets the original page URL as the Referer on the extension's resource downloads during saving to support referrer checks for images, fonts and similar resources.</li>
+    <li>Host access <code>&lt;all_urls&gt;</code>: supports saving articles and external images, CSS and fonts across sites, and connecting to Google APIs. It is not used to collect your entire browsing history.</li>
+  </ul>
+  <h2>7. Retention, Trash and deletion</h2>
+  <p>Ordinary archives and settings remain until you delete them. Deleting an article in the app or extension moves it to Trash, where it can be restored. After 30 days, or when you choose permanent deletion or empty Trash, it cannot be restored. Each device removes body and thumbnail files during cleanup, and Drive removes them during synchronization. Devices that are off or offline apply changes when they next run or synchronize; all copies are not necessarily erased immediately on day 30.</p>
+  <p>After permanent deletion, <code>meta.json</code> remains as a deletion record for other devices, including the original URL, title and item metadata. Cleanup deletes the entire item folder after another 30 days from permanent deletion (for automatic deletion, the point 30 days after moving to Trash).</p>
+  <ul>
+    <li><strong>Stop Google access.</strong> Disconnect Drive in the Chrome extension's library settings. If it reports a revocation failure, remove access through <a href="https://myaccount.google.com/connections">Google third-party connections</a>. Android 0.1.0 has no in-app disconnect button; remove its access on the same Google account page. Revoking access alone does not delete local or Drive files.</li>
+    <li><strong>Android local data.</strong> Uninstall the app or clear its storage in Android settings to delete app-private archives, indexes, preferences and WebView site data. Drive and other devices' copies remain.</li>
+    <li><strong>Chrome local data.</strong> Removing the extension deletes its browser-profile storage but leaves archives in your selected PC folder. Delete that folder separately using your file manager. Removing the extension does not erase browser website sign-in data.</li>
+    <li><strong>Entire Drive library.</strong> First stop Google access on all devices to prevent re-upload, then delete the <code>Syncbox Archive</code> folder in Drive and permanently delete it from Drive Trash. Delete local copies on each device separately.</li>
+  </ul>
+  <h2>8. Contact and documentation site</h2>
+  <p>Contact <a href="mailto:studiomonmal@gmail.com">studiomonmal@gmail.com</a>. Information and a reply address you send in an inquiry are processed to respond. Do not send private saved articles, passwords, authentication tokens, cookies or codes.</p>
+  <p>This documentation site has no analytics scripts, input forms or cookie-setting code. GitHub Pages may process access information such as IP addresses to serve pages; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. Relevant documents and effective dates will be updated when data practices change.</p>
+</section>
+</main>
+<footer><a href="mailto:studiomonmal@gmail.com">studiomonmal@gmail.com</a> · <a href="../../../">Studio Monmal</a></footer>
+</body>
+</html>
