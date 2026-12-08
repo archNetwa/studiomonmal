@@ -51,6 +51,7 @@
     <li><code>storage</code>: 설정·Google 연결 상태와 저장·동기화 상태를 보관합니다.</li>
     <li><code>unlimitedStorage</code>: 보관함의 검색 텍스트·미리보기 등을 포함한 브라우저 저장 색인을 유지하는 데 사용합니다.</li>
     <li><code>contextMenus</code>: 페이지의 우클릭 메뉴에 저장 명령을 제공합니다.</li>
+    <li><code>alarms</code>: 보관함 탭이 닫혀 있어도 15분마다, Chrome 시작 시, 저장 직후 Drive 동기화를 예약합니다.</li>
     <li><code>declarativeNetRequestWithHostAccess</code>: 확장이 저장 중 내려받는 리소스 요청에 원본 페이지 주소의 Referer를 설정해 이미지·글꼴 등의 참조 검사를 지원합니다.</li>
     <li>호스트 접근 <code>&lt;all_urls&gt;</code>: 여러 사이트의 글과 외부 이미지·CSS·글꼴 등을 저장하고 Google API에 접속하기 위해 사용합니다. 모든 방문 기록을 수집하는 용도가 아닙니다.</li>
   </ul>
@@ -95,6 +96,7 @@
     <li><code>storage</code>: stores preferences, Google connection state and saving/synchronization status.</li>
     <li><code>unlimitedStorage</code>: supports browser library indexes containing search text and thumbnails.</li>
     <li><code>contextMenus</code>: adds a page-saving command to the context menu.</li>
+    <li><code>alarms</code>: schedules Drive sync every 15 minutes, at Chrome startup and shortly after saving, even when the library tab is closed.</li>
     <li><code>declarativeNetRequestWithHostAccess</code>: sets the original page URL as the Referer on the extension's resource downloads during saving to support referrer checks for images, fonts and similar resources.</li>
     <li>Host access <code>&lt;all_urls&gt;</code>: supports saving articles and external images, CSS and fonts across sites, and connecting to Google APIs. It is not used to collect your entire browsing history.</li>
   </ul>
