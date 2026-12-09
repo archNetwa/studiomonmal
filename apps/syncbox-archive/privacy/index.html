@@ -35,7 +35,7 @@
   </ul>
   <h2>3. Android 앱</h2>
   <p>앱은 공유받은 웹 주소를 자체 WebView로 직접 열어 저장합니다. 사이트 로그인은 앱 안의 사이트 화면에서 사용자가 직접 하며, WebView의 쿠키·사이트 저장소로 로그인 상태가 기기에 남을 수 있습니다. 접근성 서비스, 다른 앱 화면 조작, 화면 녹화를 사용하지 않습니다.</p>
-  <p>저장본은 폰의 앱 전용 <code>library/</code> 폴더에, 검색용 색인·설정·동기화 비교 기록은 앱 전용 데이터에 보관합니다. 저장 상태 알림을 위해 Android 알림 권한을 요청합니다. Google Drive 업로드·다운로드는 Wi-Fi(비종량제 네트워크)에서만 허용하며 이 제한은 끌 수 없습니다. 이 제한은 웹 글 자체를 열거나 저장할 때의 통신을 막는 설정이 아닙니다.</p>
+  <p>저장본은 폰의 앱 전용 <code>library/</code> 폴더에, 검색용 색인·설정·동기화 비교 기록은 앱 전용 데이터에 보관합니다. 저장 상태 알림을 위해 Android 알림 권한을 요청합니다. Google Drive 업로드·다운로드는 Wi-Fi(비종량제 네트워크)에서만 허용합니다. 설정에서 ‘모바일 데이터로도 동기화’(기본 꺼짐)를 켜면 모바일 데이터·종량제 연결에서도 동기화하며 데이터 요금이 발생할 수 있습니다. 이 제한은 웹 글 자체를 열거나 저장할 때의 통신을 막는 설정이 아닙니다.</p>
   <h2>4. Chrome 확장</h2>
   <p>확장은 사용자가 저장을 요청한 탭에 스크립트를 실행해 페이지 내용을 읽고 리소스를 내려받습니다. 현재 보이는 탭의 정지 이미지를 목록 미리보기로 만들 수 있으며 화면 녹화는 하지 않습니다. 저장본은 PC에서 사용자가 선택하고 읽기·쓰기를 허용한 폴더에 보관합니다.</p>
   <p>브라우저 프로필의 IndexedDB에는 선택 폴더의 접근 핸들, 메타데이터·검색 텍스트·미리보기의 파생 색인과 동기화 비교 기록을 보관합니다. <code>chrome.storage.local</code>에는 설정과 Google 연결 상태를, <code>chrome.storage.session</code>에는 계정 이메일 주소와 저장·동기화 진행 상태 등을 보관합니다. 폴더의 파일이 정본이며 색인은 다시 만들 수 있습니다.</p>
@@ -80,7 +80,7 @@
   </ul>
   <h2>3. Android app</h2>
   <p>The app opens shared web URLs directly in its own WebView to save them. You sign into sites yourself in the app's site screen; WebView cookies and site storage can retain the session on the device. It uses no accessibility service, control of other apps' screens or screen recording.</p>
-  <p>Archives stay in the phone's app-private <code>library/</code> folder; search indexes, preferences and synchronization comparison records stay in app-private data. Android notification permission is requested for saving-status notifications. Drive uploads and downloads run only on Wi-Fi (an unmetered network), with no setting to disable this restriction. This is not a restriction on network traffic used to open or save the web article itself.</p>
+  <p>Archives stay in the phone's app-private <code>library/</code> folder; search indexes, preferences and synchronization comparison records stay in app-private data. Android notification permission is requested for saving-status notifications. Drive uploads and downloads run only on Wi-Fi (an unmetered network) by default. Turning on “Sync on mobile data too” (off by default) in settings also allows mobile data and metered connections, which may incur data charges. This is not a restriction on network traffic used to open or save the web article itself.</p>
   <h2>4. Chrome extension</h2>
   <p>The extension runs a script in the tab you request to save, reads its content and downloads resources. It may create a still image of the visible tab as a library thumbnail; it does not record screen video. Archives stay in the PC folder you select and grant read/write access to.</p>
   <p>IndexedDB in the browser profile stores the selected folder handle, derived indexes of metadata, search text and thumbnails, and synchronization comparison records. <code>chrome.storage.local</code> holds preferences and Google connection state; <code>chrome.storage.session</code> holds the account email and saving/synchronization status. The folder's files are authoritative; indexes can be rebuilt.</p>
