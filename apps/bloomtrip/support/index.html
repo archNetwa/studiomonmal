@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="마실맵(BloomTrip) 자주 묻는 질문, 알림·백업·엑셀 사용 안내, 데이터 출처 및 오픈소스 라이선스 요약입니다.">
+  <title>마실맵 / BloomTrip 지원 / Support | Studio Monmal</title>
+  <link rel="canonical" href="https://archnetwa.github.io/studiomonmal/apps/bloomtrip/support/">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+  <p class="sub">Studio Monmal · 마실맵 / BloomTrip</p>
+  <h1>지원 · 데이터 출처</h1>
+  <p lang="en">Support &amp; Data Sources</p>
+  <p class="sub">기준 버전 / Covered version: Android 1.0.0 (<code>dev.thor016</code>)<br>시행일 및 업데이트 / Effective and updated <time datetime="2026-12-20">2026-12-20</time></p>
+</header>
+<nav aria-label="앱 문서 / App documents">
+  <a href="../">마실맵 / BloomTrip</a>
+  <a href="../privacy/">개인정보처리방침 / Privacy Policy</a>
+  <a href="../terms/">이용약관 / Terms of Service</a>
+  <a href="./" aria-current="page">지원 / Support</a>
+</nav>
+<div class="lang"><a href="#ko">한국어</a><a href="#en" lang="en">English</a></div>
+<main>
+<section id="ko" lang="ko">
+  <h2>자주 묻는 질문 (FAQ)</h2>
+  <h3>알림이 제때 울리지 않아요.</h3>
+  <ul>
+    <li>Android 설정 → 앱 → 마실맵 → <strong>알림</strong>이 허용되어 있는지 확인하세요.</li>
+    <li>제조사별 <strong>배터리 최적화 / 절전 모드 예외</strong>에 마실맵을 추가하면 백그라운드 알림 차단을 줄일 수 있습니다.</li>
+    <li>정확한 시각에 알림을 받고 싶다면 설정에서 <strong>정시 알림(<code>SCHEDULE_EXACT_ALARM</code>)</strong> 권한 허용 상태를 확인하세요.</li>
+    <li>기기를 재부팅한 뒤에는 앱이 <code>RECEIVE_BOOT_COMPLETED</code> 권한으로 기존 예약을 다시 등록합니다.</li>
+  </ul>
+
+  <h3>자동 백업과 복원은 어떻게 하나요?</h3>
+  <ul>
+    <li>앱 내 설정에서 기기 내부의 별도 백업 폴더를 한 번 선택하면 자동 백업이 <strong>최대 2건</strong>까지 유지됩니다.</li>
+    <li>수동 백업은 <strong>암호화되지 않은 평문 ZIP</strong> 파일로 저장되므로 클라우드 자동 동기화·공유 폴더에 보관하지 마세요.</li>
+    <li>복원 시에는 앱 내 복원 메뉴에서 백업 ZIP 파일을 선택해 불러옵니다.</li>
+  </ul>
+
+  <h3>엑셀(<code>.xlsx</code>/<code>.csv</code>) 내보내기·불러오기 주의사항</h3>
+  <ul>
+    <li>내보낸 파일에는 사용자가 입력한 메모·날짜 수정 내용이 포함될 수 있습니다.</li>
+    <li>스프레드시트 프로그램에서 열 때 날짜 형식이나 한글 인코딩(UTF-8)이 바뀌면 다시 불러올 때 일부 값이 달라질 수 있으므로 원본 사본을 따로 보관하세요.</li>
+  </ul>
+
+  <h3>데이터를 삭제하고 싶어요.</h3>
+  <ul>
+    <li>앱 내에서 목록, 추가한 명소, 방문 기록, 사진, 알림을 개별 삭제할 수 있습니다.</li>
+    <li>전체 초기화는 Android 설정 → 앱 → 마실맵 → 저장공간 → 데이터 삭제 또는 앱 제거로 진행합니다.</li>
+    <li>직접 내보낸 백업 ZIP과 엑셀(<code>.xlsx</code>/<code>.csv</code>) 파일은 기기 파일 관리자에서 따로 삭제하세요.</li>
+  </ul>
+
+  <h2>데이터 출처 및 오픈소스 라이선스 요약</h2>
+  <ul>
+    <li><strong>행정구역 경계 지도:</strong> 통계청(KOSTAT) 2018 행정구역 경계 기반 경량 변환 데이터 (<code>southkorea/southkorea-maps</code>).</li>
+    <li><strong>공공데이터·지역 관광 참고자료:</strong> 공공데이터포털 표준 데이터 및 경남 관광정보 등 오프라인 참고 자료.</li>
+    <li><strong>오픈소스 소프트웨어:</strong> Android Jetpack(Compose, Room, DataStore, WorkManager, Adaptive Layout), Kotlin, kotlinx.serialization, kotlinx.coroutines (Apache License 2.0) 등.</li>
+  </ul>
+
+  <h2>문의</h2>
+  <p>오류 제보, 기능 문의, 데이터 정정 요청은 <a href="mailto:StudioMonmal@gmail.com">StudioMonmal@gmail.com</a>으로 보내주세요. 기기 모델, Android 버전, 앱 버전(1.0.0)을 함께 알려주시면 확인에 도움이 됩니다. 개인 사진이나 비밀번호는 보내지 마세요.</p>
+</section>
+<hr>
+<section id="en" lang="en">
+  <h2>Frequently Asked Questions (FAQ)</h2>
+  <h3>Reminders do not arrive on time.</h3>
+  <ul>
+    <li>Check that <strong>Notifications</strong> are enabled under Android Settings → Apps → BloomTrip.</li>
+    <li>Exclude BloomTrip from <strong>battery optimization / power-saving restrictions</strong> so the system does not delay local alarms.</li>
+    <li>For exact delivery times, check whether <strong>exact alarms (<code>SCHEDULE_EXACT_ALARM</code>)</strong> are allowed in system settings.</li>
+    <li>After a reboot, the app uses <code>RECEIVE_BOOT_COMPLETED</code> to reschedule reminders you already enabled.</li>
+  </ul>
+
+  <h3>How do automatic backups and restore work?</h3>
+  <ul>
+    <li>Select a dedicated local backup folder once in Settings; the app keeps up to <strong>2 automatic backups</strong> there.</li>
+    <li>Manual backups are saved as <strong>unencrypted plaintext ZIP archives</strong>. Avoid keeping them in cloud auto-sync or shared folders.</li>
+    <li>To restore, open the restore option in Settings and pick a backup ZIP archive.</li>
+  </ul>
+
+  <h3>Notes on spreadsheet (<code>.xlsx</code>/<code>.csv</code>) export and import</h3>
+  <ul>
+    <li>Exported files may contain personal notes and custom date edits.</li>
+    <li>Opening and re-saving in spreadsheet editors can alter date formats or text encoding (UTF-8); keep an untouched copy before editing.</li>
+  </ul>
+
+  <h3>How do I delete my data?</h3>
+  <ul>
+    <li>You can delete lists, custom spots, visit logs, photos, and reminders individually inside the app.</li>
+    <li>To clear everything, delete app storage under Android Settings → Apps → BloomTrip → Storage or uninstall the app.</li>
+    <li>Remove exported backup ZIP and spreadsheet (<code>.xlsx</code>/<code>.csv</code>) files separately with your file manager.</li>
+  </ul>
+
+  <h2>Data sources and open-source licenses</h2>
+  <ul>
+    <li><strong>Administrative boundary map:</strong> simplified geometry derived from Statistics Korea (KOSTAT) 2018 boundaries (<code>southkorea/southkorea-maps</code>).</li>
+    <li><strong>Public data &amp; regional tourism references:</strong> public open-data portals and regional tourism information compiled for offline reference.</li>
+    <li><strong>Open-source software:</strong> Android Jetpack (Compose, Room, DataStore, WorkManager, Adaptive Layout), Kotlin, kotlinx.serialization, kotlinx.coroutines (Apache License 2.0), and related libraries.</li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p>For bug reports, questions, or data corrections, email <a href="mailto:StudioMonmal@gmail.com">StudioMonmal@gmail.com</a>. Including your device model, Android version, and app version (1.0.0) helps troubleshooting. Please do not attach private photos or passwords.</p>
+</section>
+</main>
+<footer><a href="mailto:StudioMonmal@gmail.com">StudioMonmal@gmail.com</a> · <a href="../../../">Studio Monmal</a></footer>
+</body>
+</html>
